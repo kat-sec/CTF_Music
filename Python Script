@@ -1,0 +1,16 @@
+# Letters for notes: C, D, E, F, G, A, B
+# First 11 notes of Jingle Bells
+
+correct_sequence = ["E", "E", "E", "E", "E", "E", "E", "G", "C", "D", "E"]
+flag = "AUCTF{CHRISTMAS_MELODY}"
+
+print("Welcome to Jingle Bells Music Game!")
+print("Enter the first 11 notes for the melody. Use letters C D E F G A B. ")
+
+user_input = input("Notes (Seperated by space): ").strip().upper().split()
+
+if user_input == correct_sequence:
+    print("Well Done! The flag is AUCTF{CHRISTMAS_MELODY}")
+
+else:
+    print("Almost! Try again. ")
